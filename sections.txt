@@ -1,0 +1,66 @@
+Sections of Neverloseck (2) (1).dll
+===================================
+
+.text  va=0x1000  vsize=5674373  raw=0xc00  rsize=5674496  CODE EXECUTE READ
+.rdata  va=0x56b000  vsize=3857646  raw=0x56a200  rsize=3857920  INITIALIZED_DATA READ
+.data  va=0x919000  vsize=8377616  raw=0x918000  rsize=3693568  INITIALIZED_DATA READ WRITE
+.pdata  va=0x1117000  vsize=203772  raw=0xc9dc00  rsize=203776  INITIALIZED_DATA READ
+.fptable  va=0x1149000  vsize=256  raw=0xccf800  rsize=512  INITIALIZED_DATA READ WRITE
+.rsrc  va=0x114a000  vsize=46112  raw=0xccfa00  rsize=46592  INITIALIZED_DATA READ
+.reloc  va=0x1156000  vsize=34940  raw=0xcdb000  rsize=35328  INITIALIZED_DATA READ
+.nlart  va=0x115f000  vsize=383344  raw=0xce3a00  rsize=383488  INITIALIZED_DATA READ
+.uifix  va=0x11bd000  vsize=131072  raw=0xd41400  rsize=131072  CODE EXECUTE READ
+.fixdata  va=0x11dd000  vsize=65536  raw=0xd61400  rsize=4096  INITIALIZED_DATA READ WRITE
+.nlprof  va=0x11ed000  vsize=73728  raw=0xd62400  rsize=73728  INITIALIZED_DATA READ WRITE
+.luaTxt  va=0x11ff000  vsize=13222  raw=0xd74400  rsize=13312  CODE EXECUTE READ
+.luaRod  va=0x1203000  vsize=3580  raw=0xd77800  rsize=3584  INITIALIZED_DATA READ
+.luaDbg  va=0x1204000  vsize=53  raw=0xd78600  rsize=512  INITIALIZED_DATA READ
+.luaDat  va=0x1205000  vsize=590904  raw=0x0  rsize=0  INITIALIZED_DATA READ WRITE
+.luaPdt  va=0x1296000  vsize=264  raw=0xd78800  rsize=512  INITIALIZED_DATA READ
+.nlrt  va=0x1297000  vsize=204240  raw=0xd78a00  rsize=204288  INITIALIZED_DATA READ
+.spuTxt  va=0x12c9000  vsize=1089  raw=0xdaa800  rsize=1536  CODE EXECUTE READ
+.spuRod  va=0x12ca000  vsize=145016  raw=0xdaae00  rsize=145408  INITIALIZED_DATA READ
+.spuDbg  va=0x12ee000  vsize=53  raw=0xdce600  rsize=512  INITIALIZED_DATA READ
+.spuPdt  va=0x12ef000  vsize=24  raw=0xdce800  rsize=512  INITIALIZED_DATA READ
+.rt5Txt  va=0x12f0000  vsize=4762  raw=0xdcea00  rsize=5120  CODE EXECUTE READ
+.rt5Rod  va=0x12f2000  vsize=146236  raw=0xdcfe00  rsize=146432  INITIALIZED_DATA READ
+.rt5Dbg  va=0x1316000  vsize=53  raw=0xdf3a00  rsize=512  INITIALIZED_DATA READ
+.rt5Dat  va=0x1317000  vsize=131408  raw=0xdf3c00  rsize=512  INITIALIZED_DATA READ WRITE
+.rt5Pdt  va=0x1338000  vsize=120  raw=0xdf3e00  rsize=512  INITIALIZED_DATA READ
+.kb50  va=0x1339000  vsize=610  raw=0xdf4000  rsize=1024  CODE EXECUTE READ
+.kb51  va=0x133a000  vsize=164  raw=0xdf4400  rsize=512  INITIALIZED_DATA READ
+.kb52  va=0x133b000  vsize=53  raw=0xdf4600  rsize=512  INITIALIZED_DATA READ
+.kb53  va=0x133c000  vsize=2608  raw=0x0  rsize=0  INITIALIZED_DATA READ WRITE
+.kb54  va=0x133d000  vsize=12  raw=0xdf4800  rsize=512  INITIALIZED_DATA READ
+.helpTxt  va=0x133e000  vsize=36864  raw=0xdf4a00  rsize=36864  CODE EXECUTE READ
+.helpDat  va=0x1347000  vsize=364544  raw=0xdfda00  rsize=364544  INITIALIZED_DATA READ WRITE
+.relTxt  va=0x13a0000  vsize=4096  raw=0xe56a00  rsize=4096  CODE EXECUTE READ
+.relDat  va=0x13a1000  vsize=4096  raw=0xe57a00  rsize=4096  INITIALIZED_DATA READ WRITE
+.b3Txt  va=0x13a2000  vsize=12288  raw=0xe58a00  rsize=12288  CODE EXECUTE READ
+.b3Dat  va=0x13a5000  vsize=73728  raw=0xe5ba00  rsize=73728  INITIALIZED_DATA READ WRITE
+.grTx  va=0x13b7000  vsize=28672  raw=0xe6da00  rsize=28672  CODE EXECUTE READ
+.luaAPI  va=0x13be000  vsize=221419  raw=0xe74a00  rsize=221696  INITIALIZED_DATA READ
+.inFix  va=0x13f5000  vsize=1024  raw=0xeaac00  rsize=1024  CODE EXECUTE READ
+.eTxt  va=0x13f6000  vsize=32262  raw=0xeab000  rsize=32768  CODE EXECUTE READ
+.eRdata  va=0x13fe000  vsize=4172  raw=0xeb3000  rsize=4608  INITIALIZED_DATA READ
+.eBuild  va=0x1400000  vsize=53  raw=0xeb4200  rsize=512  INITIALIZED_DATA READ
+.eData  va=0x1401000  vsize=658576  raw=0x0  rsize=0  INITIALIZED_DATA READ WRITE
+.ePdata  va=0x14a2000  vsize=192  raw=0xeb4400  rsize=512  INITIALIZED_DATA READ
+.eUnw  va=0x14a3000  vsize=207132  raw=0xeb4600  rsize=207360  INITIALIZED_DATA READ
+.qTxt  va=0x14d6000  vsize=6786  raw=0xee7000  rsize=7168  CODE EXECUTE READ
+.qRdata  va=0x14d8000  vsize=1112  raw=0xee8c00  rsize=1536  INITIALIZED_DATA READ
+.qBuild  va=0x14d9000  vsize=53  raw=0xee9200  rsize=512  INITIALIZED_DATA READ
+.qPdata  va=0x14da000  vsize=132  raw=0xee9400  rsize=512  INITIALIZED_DATA READ
+.qUnw  va=0x14db000  vsize=207264  raw=0xee9600  rsize=207360  INITIALIZED_DATA READ
+.nTxt  va=0x150e000  vsize=41407  raw=0xf1c000  rsize=41472  CODE EXECUTE READ
+.nRdata  va=0x1519000  vsize=6820  raw=0xf26200  rsize=7168  INITIALIZED_DATA READ
+.nBuild  va=0x151b000  vsize=53  raw=0xf27e00  rsize=512  INITIALIZED_DATA READ
+.nData  va=0x151c000  vsize=679200  raw=0xf28000  rsize=512  INITIALIZED_DATA READ WRITE
+.nPdata  va=0x15c2000  vsize=336  raw=0xf28200  rsize=512  INITIALIZED_DATA READ
+.nUnw  va=0x15c3000  vsize=207600  raw=0xf28400  rsize=207872  INITIALIZED_DATA READ
+.lTxt  va=0x15f6000  vsize=326  raw=0xf5b000  rsize=512  CODE EXECUTE READ
+.lRdata  va=0x15f7000  vsize=200  raw=0xf5b200  rsize=512  INITIALIZED_DATA READ
+.lBuild  va=0x15f8000  vsize=53  raw=0xf5b400  rsize=512  INITIALIZED_DATA READ
+.lData  va=0x15f9000  vsize=32  raw=0xf5b600  rsize=512  INITIALIZED_DATA READ WRITE
+.lPdata  va=0x15fa000  vsize=12  raw=0xf5b800  rsize=512  INITIALIZED_DATA READ
+.lUnw  va=0x15fb000  vsize=207612  raw=0xf5ba00  rsize=207872  INITIALIZED_DATA READ

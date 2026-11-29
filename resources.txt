@@ -1,0 +1,19 @@
+Resources of Neverloseck (2) (1).dll
+====================================
+
+RCDATA (1)
+  201  lang=1033  rva=0x114a0a0  size=45564
+
+MANIFEST (1)
+  2  lang=1033  rva=0x11552a0  size=381
+    <?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+    <assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+      <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+        <security>
+          <requestedPrivileges>
+            <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+          </requestedPrivileges>
+        </security>
+      </trustInfo>
+    </assembly>
+    

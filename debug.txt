@@ -1,0 +1,10 @@
+Debug of Neverloseck (2) (1).dll
+================================
+
+PDB: E:\Projects\neverwin-v2\bin\x64\Release\neverwin.pdb
+
+CODEVIEW  type=2  rva=0x8b1ef0  size=77
+  E:\Projects\neverwin-v2\bin\x64\Release\neverwin.pdb
+0xc  type=12  rva=0x8b1f40  size=20
+0xd  type=13  rva=0x8b1f54  size=1044
+0xe  type=14  rva=0x0  size=0
